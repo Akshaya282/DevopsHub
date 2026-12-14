@@ -233,6 +233,22 @@ It helped with:
 
 Code0 suggestions were reviewed independently. Relevant changes were checked against the source code and, where applicable, verified through API requests or frontend testing. The development activity log documents the tasks, suggestions, verification, and outcomes.
 
+### Specific Code0 Development Activities
+
+The following activities were performed using the Code0 VS Code extension:
+
+1. **Project Architecture Review:** Used Code0 to review the repository structure and understand the organization of the frontend and backend.
+
+2. **Backend Configuration Review:** Used Code0 to inspect backend configuration and identify implementation gaps.
+
+3. **Deployment Module Review:** Used Code0 to review deployment models, controllers, API routes, and project relationships.
+
+4. **Incident and Webhook Review:** Used Code0 to examine incident management, webhook authentication, automatic incident creation, and duplicate handling.
+
+5. **Final Code Review:** Used Code0 to identify security concerns, database reliability issues, documentation gaps, and GitHub submission improvements.
+
+For each activity, suggestions were assessed against the actual implementation. Relevant changes and workflows were independently checked before being accepted.
+
 ## Known Limitations
 
 - This application simulates deployment management; it does not deploy applications to real cloud infrastructure.
